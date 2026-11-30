@@ -1,4 +1,10 @@
-﻿streamlit
+streamlit
 pandas
 plotly
 pymupdf
+sentence-transformers
+chromadb
+openai
+python-dotenv
+fastapi
+uvicorn
