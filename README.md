@@ -1,6 +1,6 @@
 ## Source Register
 
-This project uses the official FY 2025–26 annual reports of three NSE-listed Indian IT companies.
+The project uses the official FY 2025–26 annual reports of three NSE-listed Indian IT companies.
 
 | # | Company | NSE Symbol | Annual Report | Financial Year | Download Date |
 |---|---|---|---|---|---|
