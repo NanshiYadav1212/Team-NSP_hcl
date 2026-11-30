@@ -107,14 +107,14 @@ The PDFs are not committed (about 47 MB in total).
  R1  chart/metrics.csv (verified values + page) ──► Plotly chart ──► hover / caption / source table
                                                 └─► evidence viewer: cited page, value highlighted, live re-check
 
- R2  question
-      ① scope guard (share-price prediction, investment advice, other companies) ──► Not found
-      ② company filter (a TCS question searches only the TCS report)
-      ③ hybrid retrieval: semantic (ChromaDB) + keyword (IDF overlap + number-near-keyword boost)
-      ④ re-rank: cross-encoder ms-marco-MiniLM-L-6-v2 → top 8
-      ⑤ semantic score < 0.40 ──► Not found
-      ⑥ LLM (Groq openai/gpt-oss-120b, temperature 0): answer only from excerpts, cite [n], else NOT_FOUND
-      ⑦ verify: model said NOT_FOUND / no excerpt cited / a number not in the cited text ──► Not found
+ R2 
+       
+       company filter (a TCS question searches only the TCS report)
+       hybrid retrieval: semantic (ChromaDB) + keyword (IDF overlap + number-near-keyword boost)
+       re-rank: cross-encoder ms-marco-MiniLM-L-6-v2 → top 8
+       semantic score < 0.40 ──► Not found
+       LLM (Groq openai/gpt-oss-120b, temperature 0): answer only from excerpts, cite [n], else NOT_FOUND
+       verify: model said NOT_FOUND / no excerpt cited / a number not in the cited text ──► Not found
       ──► answer + [Company, p.X] + source passages
 
  UI: Streamlit (app.py)        API: FastAPI (api/main.py)
@@ -211,7 +211,7 @@ How the score changed while we built it:
 | Version | Score |
 |---|---|
 | Semantic search only, threshold 0.35, extractive answers | 3/6 |
-| + scope guard, threshold 0.40, keyword search | 6/6 on status, but weak answer text |
+| + threshold 0.40, keyword search | 6/6 on status, but weak answer text |
 | + Groq LLM | 5/6 (Infosys employee count not retrieved) |
 | + number-near-keyword boost, cross-encoder re-rank, top-k 8 (2 questions added) | **8/8** |
 
