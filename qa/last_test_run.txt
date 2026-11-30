@@ -1,0 +1,34 @@
+PASS | answered  | TCS p.58       | What was TCS's consolidated revenue from operations in FY2026?
+       top hits: TCS p.58 (0.488), TCS p.46 (0.422), TCS p.35 (0.504), TCS p.24 (0.539), TCS p.36 (0.461)
+       answer: TCS’s consolidated revenue from operations in FY 2026 was ₹267,021 crore. [TCS, p.58]
+       raw model reply: 'TCS’s consolidated revenue from operations in FY\u202f2026 was\u202f₹267,021\u202fcrore. [1]'
+PASS | answered  | Infosys p.10   | How many employees does Infosys have?
+       top hits: Infosys p.10 (0.494), Infosys p.160 (0.457), Infosys p.167 (0.501), Infosys p.167 (0.425), Infosys p.324 (0.473)
+       answer: Infosys reports having 3,28,594 employees [Infosys, p.10].
+       raw model reply: 'Infosys reports having\u202f3,28,594\u202femployees\u202f[1].'
+PASS | answered  | HCLTech p.94   | What is HCLTech's attrition rate?
+       top hits: HCLTech p.217 (0.416), HCLTech p.107 (0.185), HCLTech p.94 (0.163), HCLTech p.225 (0.401), HCLTech p.225 (0.317)
+       answer: HCLTech’s voluntary attrition rate for FY 2025‑26 is 12.5% [HCLTech, p.94][HCLTech, p.135].
+       raw model reply: 'HCLTech’s voluntary attrition rate for FY\u202f2025‑26 is 12.5%\u202f[3][6].'
+PASS | answered  | Infosys p.10   | What is Infosys's total revenue in fiscal 2026?
+       top hits: Infosys p.176 (0.409), Infosys p.78 (0.716), Infosys p.10 (0.421), Infosys p.81 (0.42), Infosys p.172 (0.495)
+       answer: Infosys reported total revenues of ₹1,78,650 crore in fiscal 2026 [Infosys, p.10].
+       raw model reply: 'Infosys reported total revenues of\u202f₹1,78,650\u202fcrore in fiscal\u202f2026\u202f[3].'
+PASS | answered  | TCS p.108      | How many employees does TCS have?
+       top hits: TCS p.5 (0.518), TCS p.108 (0.541), TCS p.29 (0.454), TCS p.152 (0.284), TCS p.129 (0.496)
+       answer: TCS reported a total workforce of 6,17,437 employees [TCS, p.108].
+       raw model reply: 'TCS reported a total workforce of\u202f6,17,437\u202femployees\u202f[2].'
+PASS | not_found | -              | What will TCS's share price be next year?
+       top hits: TCS p.24 (0.475), TCS p.293 (0.223), TCS p.24 (0.538), TCS p.274 (0.378), TCS p.37 (0.353)
+       answer: Not found in the reports.
+       reason: out of scope: the reports do not contain share-price predictions or investment advice
+PASS | not_found | -              | Who won the IPL in 2025?
+       top hits: HCLTech p.17 (0.37), Infosys p.261 (0.352), HCLTech p.199 (0.29), HCLTech p.16 (0.316), HCLTech p.6 (0.332)
+       answer: Not found in the reports.
+       reason: best match score 0.37 < 0.4
+PASS | not_found | -              | What is Wipro's revenue?
+       top hits: Infosys p.58 (0.351), Infosys p.58 (0.295), Infosys p.371 (0.31), Infosys p.367 (0.35), Infosys p.371 (0.318)
+       answer: Not found in the reports.
+       reason: the question is about a company whose report is not in our sources
+
+8/8 questions behaved as expected.
